@@ -1,7 +1,7 @@
 F3 Mini lets you configure it without restarting the world / client. Edit the file, save, and the config change will take place after a few seconds.
 
 ## Configuration file
-The configuration file will be created with the default configuration after Minecraft loads the mod for the first time.
+The configuration file will be created with default values after Minecraft loads the mod for the first time.
 The config file will be located at `.minecraft/config/f3mini-client.toml`
 
 ## Available configurations
